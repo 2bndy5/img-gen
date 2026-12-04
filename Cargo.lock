@@ -1591,9 +1591,9 @@ dependencies = [
 
 [[package]]
 name = "octicons-pack"
-version = "19.42.0"
+version = "19.43.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "45989fe5cd1903bf96e8f0f10ff3299ef5533ea5e0f3d190a01d5cd2f26bf09b"
+checksum = "9861b04216456e30fa7db47403c012bc47a0b5c7ef53ec0c012778d02adcdf9b"
 
 [[package]]
 name = "once_cell"
@@ -2542,9 +2542,9 @@ checksum = "e3a9fe34e3e7a50316060351f37187a3f546bce95496156754b601a5fa71b76e"
 
 [[package]]
 name = "simple-icons-pack"
-version = "16.38.0"
+version = "16.38.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c9e276e786daee3ef507c56a43d2bd4920e38c0d1f6c48ad0af885ab8c970bc7"
+checksum = "b62d4174998937dea81704b5b9c72a0e3350b2c8c15be5e1597db1a23d8eb062"
 
 [[package]]
 name = "simplecss"
